@@ -67,15 +67,18 @@
       <button>Apply Now</button>
     </section>
     <script>
-      let age = prompt("What is your age?");
-
-      if (age >= 18) {
-        alert("You can apply to SheCodes");
+      function askForNameAndAge() {
+        let name = prompt("What's your first name?");
+        let age = prompt("What's your age?");
+        if (age >= 18) {
+          alert("Hi, " + name + "! Welcome to SheCodes!");
+        } else {
+          alert("Sorry, " + name + "! You cannot join SheCodes!");
+        }
       }
 
-      if (age <= 18) {
-        alert("You cannot apply");
-      }
+      let element = document.querySelector("button");
+      element.addEventListener("click", askForNameAndAge);
     </script>
   </body>
 </html>
